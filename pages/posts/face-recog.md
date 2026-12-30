@@ -30,18 +30,10 @@ This project used images datasets collected from the DAISY peers at HSD on 2023.
 - Label the image datasets by locating it to different folder.
 
 ### Result
-**CNN** results with known faces within the dataset :
-
-<img src="https://github.com/adhamarif/face-recognition/blob/main/readme_graphics/Kenny%20-%20Detected.PNG" width="360" height="360"> <img src="https://github.com/adhamarif/face-recognition/blob/main/readme_graphics/Dennis%20-%20Detected.PNG" width="360" height="360">
-
 **CNN** results with random unknown faces from the internet :
 
 <img src="https://github.com/adhamarif/face-recognition/blob/main/readme_graphics/MJ%20-%20Undetected.PNG" width="360" height="360"> <img src="https://github.com/adhamarif/face-recognition/blob/main/readme_graphics/Son%20-%20Undetected.PNG" width="360" height="360">
 
-**Autoencoder** results with known faces within the dataset :
-
- <img src="https://github.com/adhamarif/face-recognition/blob/main/readme_graphics/AE-detected.jpg" width="360" height="360"> <img src="https://github.com/adhamarif/face-recognition/blob/main/readme_graphics/Syahid%20AE%20-%20Detected.PNG" width="360" height="360">
- 
 **Autoencoder** results with unknown faces from the internet :
 
  <img src="https://github.com/adhamarif/face-recognition/blob/main/readme_graphics/Jon%20AE%20-%20Undetected.PNG" width="360" height="360"> <img src="https://github.com/adhamarif/face-recognition/blob/main/readme_graphics/Messi%20AE%20-%20Undetected.PNG" width="360" height="360">
