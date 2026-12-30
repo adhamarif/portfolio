@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    { "source": "/posts", "destination": "/#projects", "permanent": true },
+    { "source": "/photos", "destination": "/#projects", "permanent": true },
+    { "source": "/tags/:tag*", "destination": "/#projects", "permanent": true },
+    { "source": "/posts/expense-tool", "destination": "/projects/financial-tracker", "permanent": true },
+    { "source": "/posts/face-recog", "destination": "/projects/face-recognition", "permanent": true },
+    { "source": "/posts/:slug", "destination": "/projects/:slug", "permanent": true }
+  ]
+}
