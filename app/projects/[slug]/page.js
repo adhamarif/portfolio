@@ -38,8 +38,7 @@ export default async function ProjectPage({ params }) {
       <div className="project-body">
         <div className="wrap">
           <dl className="facts">
-            <div><dt>Finished</dt><dd>{project.date}</dd></div>
-            <div><dt>Team</dt><dd>{project.team}</dd></div>
+            <div><dt>Timeline</dt><dd>{project.timeline}</dd></div>
             <div><dt>Tools</dt><dd>{project.tools}</dd></div>
           </dl>
           <div className="prose" dangerouslySetInnerHTML={{ __html: project.html }} />

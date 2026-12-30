@@ -3,8 +3,7 @@ order: 4
 title: Financial Tracker
 headline: A small app that shows where your money goes each month.
 summary: A team-built app for logging income and expenses, with interactive charts of where the money goes.
-date: February 2023
-team: Team project
+timeline: November 2022 to February 2023
 tools: Python, Streamlit, Pandas, Plotly
 code: https://github.com/till-teb/expenses-management-tool
 visual: bars

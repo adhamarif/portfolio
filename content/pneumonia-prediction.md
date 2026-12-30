@@ -3,8 +3,7 @@ order: 3
 title: Pneumonia Prediction
 headline: A small neural network matched a much larger one at spotting pneumonia in chest X-rays.
 summary: Spots signs of pneumonia in chest X-rays. A small CNN matched a much larger pretrained model.
-date: July 2023
-team: Individual project
+timeline: July 2023
 tools: Python, TensorFlow, Keras, Pandas
 code: https://github.com/adhamarif/pneumonia-prediction
 visual: score

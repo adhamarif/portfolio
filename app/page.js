@@ -49,7 +49,7 @@ function Card({ project, featured }) {
         </h3>
         <p>{project.summary}</p>
         <p className="meta">
-          {project.date}. {project.tools}
+          {project.timeline}. {project.tools}
         </p>
         <span className="more" aria-hidden="true">Read the case study</span>
       </div>

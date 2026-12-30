@@ -113,9 +113,8 @@ dt { font-weight: 800; }
 .project-header .visual svg { max-height: 240px; }
 .project-header .visual-score { border: 2px solid #7d71b3; }
 
-.project-body .wrap { display: flex; flex-wrap: wrap; gap: 32px 72px; padding-block: 64px; }
-.facts { flex: 1 1 200px; display: flex; flex-direction: column; gap: 18px; font-size: 16px; line-height: 1.45; }
-.prose { flex: 999 1 520px; max-width: 720px; }
+.project-body .wrap { max-width: 760px; padding-block: 40px 64px; }
+.facts { display: flex; flex-wrap: wrap; gap: 14px 56px; margin-bottom: 40px; padding-bottom: 24px; border-bottom: 2px solid var(--sage); font-size: 16px; line-height: 1.45; }
 .prose > :first-child { margin-top: 0; }
 .prose h2 { margin: 44px 0 12px; font-size: 28px; }
 .prose p { margin: 0 0 16px; }

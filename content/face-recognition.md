@@ -3,8 +3,7 @@ order: 2
 title: Face Recognition
 headline: A webcam app that marks each face as known or unknown, using two different neural networks.
 summary: Finds faces in live video and marks each one as known or unknown, using a CNN and an autoencoder.
-date: February 2024
-team: Two people
+timeline: October 2023 to February 2024
 tools: Python, PyTorch, OpenCV, scikit-learn
 code: https://github.com/adhamarif/face-recognition
 visual: face

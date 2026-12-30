@@ -3,8 +3,7 @@ order: 1
 title: Image Recommender
 headline: Give it one picture and it finds the most similar ones among 214,005 images.
 summary: Give it one picture and it finds the most similar ones among 214,005 images. MobileNet turns each image into a compact embedding, so finding a match becomes a simple distance calculation.
-date: August 2023
-team: Two people
+timeline: April to August 2023
 tools: Python, TensorFlow, OpenCV, SQLite, t-SNE
 code: https://github.com/adhamarif/ImageRecommender
 visual: planes
