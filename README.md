@@ -5,7 +5,8 @@ A static site built with [Next.js](https://nextjs.org/). The build writes plain 
 ## Edit the content
 
 - **Projects:** one Markdown file each in `content/`. The fields at the top fill the card and the page header; `order` sets the position on the home page.
-- **Home page text and skills:** `app/page.js`
+- **Home page text, experience and skills:** `app/page.js`
+- **CV:** `public/adham-arif-cv.pdf`. This is a public copy, so leave out the phone number and references.
 - **Contact links and page description:** `app/layout.js`
 - **Colours and layout:** `app/globals.css`
 

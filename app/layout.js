@@ -1,9 +1,9 @@
 import '@fontsource-variable/schibsted-grotesk'
 import './globals.css'
 
-const title = 'Adham Arif | Data Science and AI portfolio'
+const title = 'Adham Arif | Data & AI Engineer'
 const description =
-  'Data Science graduate working in Python, SQL and machine learning. Projects in image search, face recognition, medical imaging and data apps.'
+  'Data & AI Engineer building cloud data platforms, automated pipelines and AI tools. Experience in Malaysia and Germany, plus four machine learning and data projects.'
 
 export const metadata = {
   metadataBase: new URL('https://portfolio-adhamarif.vercel.app'),
@@ -23,6 +23,7 @@ export default function RootLayout({ children }) {
             <a className="brand" href="/">Adham Arif</a>
             <nav aria-label="Main">
               <a href="/#projects">Projects</a>
+              <a href="/#experience">Experience</a>
               <a href="/#about">About</a>
               <a href="#contact">Contact</a>
             </nav>
@@ -32,12 +33,13 @@ export default function RootLayout({ children }) {
         <footer id="contact" className="contact">
           <div className="wrap">
             <div>
-              <h2>Hiring, or have a project in mind?</h2>
-              <p>Message me on LinkedIn, or look through the code first.</p>
+              <h2>Let&apos;s talk data and AI</h2>
+              <p>Message me on LinkedIn, or read my CV first.</p>
             </div>
             <div className="actions">
-              <a className="button dark" href="https://www.linkedin.com/in/adham-arif-18985a204/">Message on LinkedIn</a>
-              <a className="button outline" href="https://github.com/adhamarif">GitHub profile</a>
+              <a className="button dark" href="https://www.linkedin.com/in/adham-arif/">Message on LinkedIn</a>
+              <a className="button outline" href="/adham-arif-cv.pdf">View CV (PDF)</a>
+              <a className="button outline" href="https://github.com/adhamarif">GitHub</a>
             </div>
           </div>
         </footer>
